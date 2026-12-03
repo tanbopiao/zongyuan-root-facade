@@ -29,7 +29,13 @@ This repository is the **public face** of that kernel: specifications, architect
 python3 sdk/mcp_server.py      # stdio: initialize → tools/list → tools/call
 ```
 
-It exposes one operator, `zongyuan_root.bootstrap.v1`, with a single tool. No external dependencies, no network calls. It is a **whitelist extraction** from the private kernel — not the kernel itself, and it does not claim to be.
+Send one line of JSON per request (JSON-RPC 2.0). This call returns `"assembled": true` when all five layers are present, and refuses with the missing ones otherwise:
+
+```json
+{"jsonrpc":"2.0","id":9,"method":"tools/call","params":{"name":"bootstrap","arguments":{"stack":{"tian":{},"di":{},"ren":{},"gui":{},"shen":{}}}}
+```
+
+It exposes one operator, `zongyuan_root.bootstrap.v1`, with a single tool (`bootstrap`). No external dependencies, no network calls. It is a **whitelist extraction** from the private kernel — not the kernel itself, and it does not claim to be.
 
 Shipping it at all is deliberate: "our specifications are public" is cheap, and something you can run in ten seconds is not.
 
