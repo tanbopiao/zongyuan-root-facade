@@ -19,7 +19,19 @@ ZONGYUAN-ROOT (internally *Ω-Brain*, product name 火斗云智 AIOS) is an oper
 | **Coordination — A2A federation** | Nodes dispatch work to each other with explicit contracts, capability negotiation and receipts. A federation behaves like an organisation, not a swarm. |
 | **Capability — MCP / Skill** | What a node can do is packaged as MCP servers and Skill plugins with declared tools, permissions and failure modes — readable before it is trusted. |
 
-This repository is the **public face** of that kernel: specifications, architecture notes and entry points. It is not the runtime source tree.
+This repository is the **public face** of that kernel: specifications, architecture notes, entry points, and one small thing you can actually run.
+
+## Minimal runnable piece
+
+`sdk/` holds the smallest honest demonstration of the idea: a **zero-dependency MCP server over stdio** (JSON-RPC 2.0), roughly 5 KB of code.
+
+```bash
+python3 sdk/mcp_server.py      # stdio: initialize → tools/list → tools/call
+```
+
+It exposes one operator, `zongyuan_root.bootstrap.v1`, with a single tool. No external dependencies, no network calls. It is a **whitelist extraction** from the private kernel — not the kernel itself, and it does not claim to be.
+
+Shipping it at all is deliberate: "our specifications are public" is cheap, and something you can run in ten seconds is not.
 
 ## Why it exists
 
