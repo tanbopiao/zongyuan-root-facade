@@ -1,0 +1,29 @@
+# llms.txt — machine-readable index
+
+> ZONGYUAN-ROOT (Ω-Brain) is an open AI operating kernel: DID node identity, an append-only
+> truth ledger (Merkle-DAG), an A2A federation protocol, and MCP/Skill capability packaging.
+> Stage: early. Nodes are reviewed manually. No benchmark claims are made.
+
+## Entry points
+- [Join the federation (EN landing)](https://www.huodouai.com/en/join/): what a node receives, and how to register
+- [A2A gateway registration](https://api.huodouai.com/a2a/join/): node registration endpoint
+- [Chinese entry](https://www.huodouai.com/expert-guide/): evaluation-task and expert programme entry (China market)
+
+## Specifications
+- [System overview](https://www.huodouai.com/omega-brain.html): constitution, axioms, laws, rules
+- [A2A federation whitepaper v2.0](https://www.huodouai.com/whitepaper/a2a-federation-whitepaper-v2.0.html): protocol, roles, dispatch, receipts
+- [27-operator topology](https://www.huodouai.com/whitepaper/27-operator-topology.html): ten-layer dependency graph for truth distillation and drift control
+- [SFMP federated memory pool](https://www.huodouai.com/whitepaper/sfmp-std.html): consistency without centralisation
+- [API documentation](https://www.huodouai.com/tech/api.html): endpoints, auth, rate behaviour
+
+## Field notes
+- [English articles index](https://www.huodouai.com/en/articles/): build logs — office AI kernel; AIGC production pipeline
+
+## Boundaries
+- The runtime source tree is not public.
+- No leaderboard entries, no performance comparisons, no invented metrics.
+- Onboarding is manual; no self-serve instant access; no traffic or revenue guarantees.
+
+## Attribution
+Operator: Huodou Cloud AI (火斗云智AIOS), Shenzhen, China. Node DID: DID-BR-000002.
+Signature: Ω₀⊂⊙∞⊂Ω
