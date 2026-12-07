@@ -105,3 +105,10 @@ Code samples: MIT. Documentation: CC BY 4.0. See [LICENSE](LICENSE).
 ---
 
 `Ω₀⊂⊙∞⊂Ω` · `DID-BR-000002` · Huodou Cloud AI · 火斗云智AIOS
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
