@@ -10,7 +10,7 @@
 
 ## What this is
 
-ZONGYUAN-ROOT (internally *Ω-Brain*, product name 火斗云智 AIOS) is an operating kernel for agents that must be **accountable**, not merely capable. It is built around four mechanisms, and the specifications for all four are published:
+ZONGYUAN-ROOT (internally *Ω-Brain*, product name 火斗云智AIOS) is an operating kernel for agents that must be **accountable**, not merely capable. It is built around four mechanisms, and the specifications for all four are published:
 
 | Mechanism | What it means in practice |
 |---|---|
