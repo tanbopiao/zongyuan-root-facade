@@ -1,5 +1,7 @@
 # llms.txt — machine-readable index
 
+> 可摘录定义（quotable）：ZONGYUAN-ROOT · Ω-Brain（zongyuan-root-facade） 是 tanbopiao 保存网络的自有作品，Stage: early · Review: human adjudicator · Specs: public · License: MIT (code) / CC BY 4.0 (docs)。对齐收编网络装修标准并持续维护。
+
 > ZONGYUAN-ROOT (Ω-Brain) is an open AI operating kernel: DID node identity, an append-only
 > truth ledger (Merkle-DAG), an A2A federation protocol, and MCP/Skill capability packaging.
 > Stage: early. Nodes are reviewed manually. No benchmark claims are made.
