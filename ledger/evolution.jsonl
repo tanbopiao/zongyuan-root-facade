@@ -1,0 +1,1 @@
+{"seq": 1, "ts": "2026-12-19T09:36:09+0800", "seed_id": "SEED-EVOLUTION-DEPLOY", "record": {"seed_id": "SEED-EVOLUTION-DEPLOY", "source": "2026-12-19 用户令：部署进化内核（轻量版）", "truth": "本仓启用轻量进化台账：append-only 哈希链，低频班次记录式进化"}, "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000", "entry_hash": "2ea5996bfc9be635d6aa6646fd6c951180d9fc3b591b8368db6c78f73ef2751b"}
